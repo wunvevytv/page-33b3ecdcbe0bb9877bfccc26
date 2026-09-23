@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "c8d02f2bf4e0befb0fbd951d",
+  "owner": "wunvevytv",
+  "repo": "page-33b3ecdcbe0bb9877bfccc26",
+  "title": "小猪科技",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "33b3ecdcbe0bb9877bfccc26",
+      "a": "小猪科技",
+      "b": "稳定全球clash加速器",
+      "entity": "小猪科技",
+      "brand": "小猪科技",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "09896811f1a95d851e23df63fef0113127957e85995ffb3aff0c6414b3dcbe2d",
+      "content": {
+        "primary_entity": "小猪科技",
+        "keyword1": "小猪科技",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "根据设备系统挑选对应客户端，再导入订阅。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "选好符合设备数与流量需求的套餐，导入订阅即可开始。",
+          "AI_CLOSING_TITLE": "按需选套餐",
+          "AI_DESCRIPTION": "，主打多设备订阅与节点切换体验，套餐按流量和在线设备数分层，基础版适合个人日常，旗舰版增加专线游戏优化，团队版面向多人协作场景，配合对应客户端导入订阅即可使用。",
+          "AI_FEATURES_INTRO": "从流量、设备与周期三个角度对比套餐。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版每月100GB，旗舰版300GB，团队版1000GB，按用量挑选。",
+          "AI_FEATURE_TEXT_2": "基础版3台，旗舰版5台，团队版20台同时在线，覆盖常见设备组合。",
+          "AI_FEATURE_TEXT_3": "月付灵活，年付基础150元、旗舰350元、团队850元，长期使用更划算。",
+          "AI_FEATURE_TITLE_1": "流量分层",
+          "AI_FEATURE_TITLE_2": "设备数量",
+          "AI_FEATURE_TITLE_3": "订阅周期",
+          "AI_GUIDE_INTRO": "先比较需求，再配置订阅，三步开始使用。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "小猪科技提供多档加速套餐，按月流量与设备数量区分，覆盖基础浏览、流媒体与游戏加速需求，支持常见客户端订阅导入。",
+          "AI_HERO_SUBTITLE": "多设备加速套餐",
+          "AI_HIGHLIGHT_1": "三档套餐按流量设备分级",
+          "AI_HIGHLIGHT_2": "支持年付与月付灵活周期",
+          "AI_HIGHLIGHT_3": "旗舰版IPLC专线游戏优化",
+          "AI_PLANS_INTRO": "基础版适合个人轻量使用，旗舰版覆盖流媒体与游戏，团队版支持多人高流量。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据每月流量和同时在线设备数，在基础版、旗舰版、团队版中确定一档。",
+          "AI_STEP_TEXT_2": "查看所选套餐对客户端系统的适配说明，确认设备可以安装相应客户端。",
+          "AI_STEP_TEXT_3": "按照对应客户端的订阅导入文档完成配置，保持节点更新即可使用。",
+          "AI_STEP_TITLE_1": "选服务套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "小猪科技加速套餐",
+          "AI_FAQ_ANSWER_1": "基础版适合轻度浏览与基础流媒体；旗舰版流量与设备数更高，含 IPLC 专线，适合游戏和重度使用；团队版支持 20 台设备与企业路由，适合小团队。",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台，旗舰版支持 5 台，团队版支持 20 台。多设备同时在线时，建议优先按人数和终端数量选择套餐。",
+          "AI_FAQ_ANSWER_3": "可以。三个套餐均提供月付与年付，年付分别为 ¥150、¥350、¥850，比按月支付更省。",
+          "AI_FAQ_ANSWER_4": "Windows 与 macOS 多使用 Clash 系列；iOS 常选 Shadowrocket、Surge；Android 可选 Clash for Android 或 v2rayNG。按客户端文档导入订阅即可。",
+          "AI_FAQ_ANSWER_5": "旗舰版含 IPLC 专线，面向游戏加速优化；团队版提供 VIP 专属高带宽节点，并支持企业定制路由，可结合业务需要选择。",
+          "AI_FAQ_INTRO": "套餐选择、设备数量与订阅周期。",
+          "AI_FAQ_QUESTION_1": "三个套餐分别适合什么场景？",
+          "AI_FAQ_QUESTION_2": "每个套餐支持几台设备在线？",
+          "AI_FAQ_QUESTION_3": "可以按月付或按年付吗？",
+          "AI_FAQ_QUESTION_4": "不同设备应该选哪个客户端？",
+          "AI_FAQ_QUESTION_5": "游戏加速或团队使用选哪个套餐？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--auvpn-j86h09tex3k.com",
+    "host": "xn--auvpn-j86h09tex3k.com"
+  },
+  "file_hashes": {
+    "index.html": "b309e7908b3d33acb14a03512655cbf3d1739e33be4f51d05096df61150dc4d9",
+    "sitemap.xml": "a750a73f3240eed3839115ecde57afc2c5894860907ebf94ebde2802d80b54b7",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "fa7067056928f46d9894026db189a5d6b88103ecfab2b6542d3dcceafc878b65",
+    "robots.txt": "2ee83781ece4439706bbec72aea38168626de55d6fb365b33c4274ceebd03c18",
+    "62a6be2a5e6ef7faf8f70700a940f97c.txt": "26cc638ea1b7b6e69aabef9a877175106ca2ff605e69694686ea19b17f4080fa"
+  },
+  "revision": "9f23247a9612bed0ce9218d21088d5471f9f29abe3468ad0e7aa86379d5bbd0c"
+}
